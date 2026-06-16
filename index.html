@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>CBT Exam System</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main-container">
+
+  <!-- LEFT SIDE -->
+
+  <div class="quiz-section">
+
+    <div class="top-bar">
+
+      <div class="logo">
+        CBT EXAM SYSTEM
+      </div>
+
+      <div class="timer-box">
+        Time Left:
+        <span id="timer">60</span>
+      </div>
+
+    </div>
+
+    <!-- QUESTIONS -->
+
+    <div id="quiz"></div>
+
+  </div>
+
+  <!-- RIGHT PANEL -->
+
+  <div class="side-panel">
+
+    <h2>Total Questions</h2>
+
+    <div id="totalQuestions" class="question-count">
+      0
+    </div>
+
+    <hr>
+
+    <h3 style="margin-top:20px;">
+      Question Status
+    </h3>
+
+    <div id="questionNumbers"></div>
+
+    <br><br>
+
+    <p>
+      🟢 Answered
+    </p>
+
+    <p style="margin-top:10px;">
+      🟡 Review
+    </p>
+
+    <p style="margin-top:10px;">
+      🟠 Current
+    </p>
+
+    <p style="margin-top:10px;">
+      🔵 Not Visited
+    </p>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
